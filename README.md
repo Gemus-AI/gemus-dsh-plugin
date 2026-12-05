@@ -26,6 +26,8 @@ From 0.1.3, use the native Plugins page to uninstall and reinstall, then enter y
 
 Windows and macOS require separate end-to-end verification. Version 0.2.11 declares DSH `>=0.2.2-rc.1 <0.3.0-0`; it was checked on 0.2.2-rc.1, 0.2.2-rc.5 and 0.2.3-alpha.2. DSH 0.2.1-rc.5 refuses it: update DSH, or install the last build for that host with `github:Gemus-AI/gemus-dsh-plugin#847e0b612437ae9a025781696b405ea831abc924` (0.2.10, no further fixes).
 
+0.2.12 adds the scene-objects and scene-source read targets; not yet re-verified end to end on DSH.
+
 ## Advanced CLI setup
 
 The existing published installer below is an International legacy path and has no installation identity preflight. Domestic users should use Desktop or the explicit manual environment below. It requires Node.js and a `dsh` command on PATH:
